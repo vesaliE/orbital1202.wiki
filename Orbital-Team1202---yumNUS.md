@@ -1,4 +1,4 @@
-# orbital1202
+# orbital1202 --- Milestone 2 
 
 What are we currently working on?
 
