@@ -1,0 +1,25 @@
+#Orbital 1202 - Current Project Status  
+
+We are currently working on modifying our UI as most emphasis was given to the features we spent most of the time in June setting up the features such as geolocation services, forum and login options.  
+
+Version 1 (developed in JUNE)
+
+<span><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-06-23%20at%2011.17.38%20AM.png" height="300px" width="200px"/><img height="300px" width="200px" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-06-23%20at%2011.23.00%20AM.png"/><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-06-23%20at%2011.45.51%20AM.png" height="300px"  width="200px"/></span>
+
+Version 2:  
+→ clicking on the cafe → leads to details page → on survey done with nus students themselves, some don’t know where waa cow is… other than their own faculties canteen and utown.. Most of them are unaware of other cafes/eateries around nus → extra benefit for those who have extra time in their hands and would like to explore nus eateries 
+→ added maps for better 
+→ as well as an view menu page for those who would want to plan ahead for their meals 
+
+<span><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.44.12%20PM.png" height="300px" width="200px"/><img height="300px" width="200px" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.44.23%20PM.png"/></span>
+
+
+Version 3: 
+→ Added top 3 picks for easy reference
+→ Changed background & UI 
+
+<span><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.36.46%20PM.png" height="300px" width="200px"/><img height="300px" width="200px" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.37.53%20PM.png"/><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.38.25%20PM.png" height="300px"  width="200px"/></span>
+
+
+
+
