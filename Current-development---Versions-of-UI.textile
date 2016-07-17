@@ -21,5 +21,9 @@ Version 3:
 <span><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.36.46%20PM.png" height="300px" width="200px"/><img height="300px" width="200px" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.37.53%20PM.png"/><img src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-07-07%20at%204.38.25%20PM.png" height="300px"  width="200px"/></span>
 
 
-
+Version 4: 
+→ Added camera option in forum for user to take pictures,
+of current situation instead
+→ Updated forum to include pictures as well 
+<span><img src="https://github.com/vesaliE/orbital1202/blob/master/Screenshot_20160717-132516.png" height="300px" width="200px"/><img height="300px" width="200px" src="https://github.com/vesaliE/orbital1202/blob/master/Screenshot_20160717-132521.png"/><p style="display:inline;">Android Emulator Picture</p><img src="https://github.com/vesaliE/orbital1202/blob/master/Screenshot_20160717-132503.png" height="300px"  width="200px"/></span>
 
