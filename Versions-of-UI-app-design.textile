@@ -1,4 +1,4 @@
-#Orbital 1202 - Current Project Status  
+#Orbital 1202 - Project Status  (till JULY 18)
 
 We are currently working on modifying our UI as most emphasis was given to the features we spent most of the time in June setting up the features such as geolocation services, forum and login options.  
 
