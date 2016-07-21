@@ -16,7 +16,7 @@ Below we will demonstrate how a user will use our app. The video below also show
 
     Login Page 
 <br>
-<img height="300" src="https://github.com/vesaliE/orbital1202/blob/master/WhatsApp-Image-20160629.jpeg" />
+<img height="300" src="https://github.com/vesaliE/orbital1202/blob/master/Appscreenshots/WhatsApp-Image-20160629.jpeg" />
 </br>
     <br>The app starts off with a login screen where the users will need to login. Upon logging in, the application will obtain and store the location of the user. Users can also sign up here if they do not have an account yet.<br />
 
@@ -24,7 +24,7 @@ Below we will demonstrate how a user will use our app. The video below also show
 
     Main Screen 
 <br>
-<img heigth="300" width="250" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-06-23%20at%2011.17.38%20AM.png"/>
+<img heigth="300" width="250" src="https://github.com/vesaliE/orbital1202/blob/master/Appscreenshots/Screen%20Shot%202016-06-23%20at%2011.17.38%20AM.png"/>
 </br>
     <br>Following login, this page is shown with various options for users to choose from. Currently, show my location is just an option we are using for testing purposes and will be removed in the final app.</br>
 
@@ -32,7 +32,7 @@ Below we will demonstrate how a user will use our app. The video below also show
 
     Check Canteen
 <br>
-<img height="300" src="https://github.com/vesaliE/orbital1202/blob/master/Screen%20Shot%202016-06-23%20at%2011.23.00%20AM.png" /> 
+<img height="300" src="https://github.com/vesaliE/orbital1202/blob/master/Appscreenshots/Screen%20Shot%202016-06-23%20at%2011.23.00%20AM.png" /> 
 </br>
    <br> Under Check Canteen, Check Cafe, Check Fastfood, a page with all the specified eateries will be listed. Each eatery is color coded according to the data obtained from our database server. Based on the number of people present in each canteen, the level of crowd is color coded in 3 colors: red (very crowded), yellow (getting crowded), and green (not very crowded).</br>
   
