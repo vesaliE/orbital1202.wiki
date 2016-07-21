@@ -1,3 +1,3 @@
-Welcome to the Orbital1202 wiki!
+Welcome to the Orbital Team1202 - yumNUS wiki!
 
-Team: Ellango Vesali, Sherina Toh Shi Pei
+Team Members: Ellango Vesali, Sherina Toh Shi Pei
