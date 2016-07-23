@@ -1,4 +1,4 @@
-## Orbital Team 1202 - yumNUS 
+## Orbital Team 1202 -<img height="100" src="https://github.com/vesaliE/orbital1202/blob/master/resources/icon.png"> yumNUS 
 
 We are using **Ionic** as our framework and **Firebase** as our backend database and using **Github** for our source code control. We have also greatly improved our UI since Milestone 2 submission and are aiming for Apollo 11. 
 
