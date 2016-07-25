@@ -1,6 +1,6 @@
 ## There are currently 3 main ways you can test our app.
 
-<h4>Ionic View (App Store app)</h4>
+<h3>Ionic View (App Store app)</h3>
 1) Install Ionic View from the App Store  
 2) Login using: **Email: testuser1202orbital@gmail.com** , **Password: team1202orbtal**  
 3) Choose orbital-1202 to test the app  
