@@ -57,7 +57,7 @@ Clicking on any Eatery will lead to a page with information of that place, such 
 This is where all the comments from the user is collated and shown. Each user's forum name, and time the comment was published is displayed. Comments are only loaded if they are sent within the day itself. If it is not, the server would delete it. Apart from sending in comments, users are also able to send in pictures to let other users witness the state of the canteen for themselves. This acts as an additional source of information for users to confirm the crowd level of the canteen before deciding on a place to eat.  
   
 <h3>Contributing a comment</h3>
-<img src="https://github.com/vesaliE/orbital1202/blob/master/appFinalscreenshots/contributeFINAL.png" width="200px">
+<img src="https://github.com/vesaliE/orbital1202/blob/master/appFinalscreenshots/contributeFINAL.png" width="200px">  
 Here is the contribute page where users can choose to either submit a comment or to take a picture. The first 3 icons on the top of the page allows the user to select how crowded they think the canteen is at the moment. They can then type in a comment which will be posted along with the icon chosen.  
   
 The final icon is the closed icon, which will be used to let other users know that a particular store is closed. Comments submitted with this icon will be displayed at the top of the page, above the other comments so that users visiting the forum will see that first.  
