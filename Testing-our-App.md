@@ -29,6 +29,8 @@ These versions above have been inputted with dummy values so that the location o
 3) Replace the js file found inside with the extracted js file
 4) Run the app with any of the above 3 methods  
 
+<h4>If you are facing any problems, please do not hesitate to contact us via slack!</h4>
+
 
 
 
