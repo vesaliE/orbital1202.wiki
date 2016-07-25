@@ -68,7 +68,7 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 → As per our mentor’s advice, not everyone knows the purpose of an app immediately after seeing it, therefore we decided to include a simple intro tutorial for new users to understand the symbols we are using. <br /></p>
 
 
-<a href="https://github.com/vesaliE/orbital1202/wiki/Milestone-3/AppFeatures">### App Details/Features: <br /></a>
+### <a href="https://github.com/vesaliE/orbital1202/wiki/Milestone-3/App-Features" style="text-decoration:none;">App Details/Features: <br /></a>
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
 Below we will demonstrate how a user will use our app. The video below also shows a live demonstration of how our app works. We will also show the various versions our app have been through after continuous user-testing with friends,family as well as surveys conducted to get feedback and peer evaluation comments.
 
