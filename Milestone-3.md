@@ -32,7 +32,7 @@ the app in order to achieve a more professional look.
 ### 4: Location specific notifications
 We were unable to do this due to the lack of time and also due to the lack of proper devices to test it out. (none of us have an android phone. As such we dedcided to leave this as=side. 
 
-### Features Implemented:<br />
+## Features Implemented:<br />
 
 <p><h4>Feature 1 - Email login and choosing of username.</h4><br />
 → This users to share as well as get information from live feed and forums.<br />
