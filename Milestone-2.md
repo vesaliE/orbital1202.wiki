@@ -59,3 +59,14 @@ The Show Nearby function in the main page brings us here.
 Where eateries nearby the user's current location will be displayed with distance from where they are as well as what kind of eatery it is (cafe, canteen, cast food). 
 
 We are intending to color code these eateries according to its crowd level and will add that in milestone 3.
+
+
+<h4> What features we will be implementing in the final sprint ? </h4>
+
+1: Half done features listed above
+
+2: Offline food menu → Provide a list of stalls available for each canteens and allows users to filter based on their choice. This is meant to serve as an incentive for users to use the app so that their location can be tracked and uploaded to our server. (Higher priority)
+
+3: Improving our UI → Currently our app only has the basic features inside and the UI is still rather plain. We will be working on the UI in July to make the design more appealing.
+
+4: Location specific notifications → Someone who wants to know the state of the canteen in school could send a ping to someone already there to get the information from them. This is a suggestion by our mentor to encourage more user interaction, and we will include it if we have time in the july sprint. (Low priority, will only be done after the above 3 are completed)
