@@ -22,7 +22,7 @@ Please allow location services to use the app. Please note that ionic view tends
 4) Open the javascript console in chrome and switch it to your preferred phone modes to test out the app  
 5) Alternatively "ionic emulate ios" or "ionic emulate android" can be used depending on your preferences  
      
-    
+<h3>Other Notes</h3>    
 These versions above have been inputted with dummy values so that the location of users in the database never gets deleted (else the app will be showing 0% for every eatery as no one is using the app at the moment). If you would like to have a look at the actual live version, please follow the following steps:  
 1) Download the js.zip file from [here](https://www.dropbox.com/s/tjwj5p2oeohqoj4/js.zip?dl=0)  
 2) Open up the project downloaded from github and open it up to orbital1201/www/   
