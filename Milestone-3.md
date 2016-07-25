@@ -23,7 +23,7 @@ Apollo 11 Extensions:
 
 ## What we proposed in milestone 2 and modified in milestone 3:<br/>
 
-### 1: Half done features listed above
+### 1: Half done features listed above completed 
 All our half done features stated in milestone 2 have been completed:
 - Adding a timestamp next to each comment
 - Color coding the eateries
@@ -31,7 +31,7 @@ All our half done features stated in milestone 2 have been completed:
 
 ### 2: Offline food menu
 An Offline food menu has been added to each canteen, which lists all the stalls available. Menus (if applicable)
-have also been added to the restaurants or cafes to incentivize users to use our app.
+have also been added to the restaurants or cafes to incentivise users to use our app.
 
 ### 3: Improving our UI 
 Our UI is now completed. We have slowly developed our UI over the course of one month, asking our friends and
@@ -40,7 +40,7 @@ our UI evolved over the past month which can be seen in "UI Changes/User Testing
 the app in order to achieve a more professional look.
 
 ### 4: Location specific notifications
-We were unable to do this due to the lack of time and also due to the lack of proper devices to test it out. (none of us have an android phone. As such we dedcided to leave this as=side. 
+We were unable to do this due to the lack of time and also due to the lack of proper devices to test it out. (none of us have an android phone. As such we decided to leave this as=side. 
 
 ## Features Implemented:<br />
 
