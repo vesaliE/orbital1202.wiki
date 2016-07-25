@@ -78,7 +78,7 @@ Include background geolocation(KIV)
 ***Version 4:***   
 → Added camera option in forum for user to take pictures,
 of current situation instead
-→ Updated forum to include pictures as well 
+→ Updated forum to include pictures as well <br />
 <img src="https://github.com/vesaliE/orbital1202/blob/master/Appscreenshots/finalLoginPage.png" width="200px">
 
 
