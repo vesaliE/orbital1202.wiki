@@ -60,8 +60,7 @@ Added icons for users to pick while commenting
 Added camera function to contribute page for users to take live images. Images would last for 20min and would be removed afterwards 
 
 ***General Comments:***  
-Color combination a little too bright and strange, especially for 'Nearby' :(
-Users felt it would be better if they do not need to type in their usernames and passwords all the time just to check for a canteen's status.  
+Color combination a little too bright and strange, especially for 'Nearby' :(Users felt it would be better if they do not need to type in their usernames and passwords all the time just to check for a canteen's status.  
 Users feel that having 2 separate button for contribute and forum is unnecessary and the contribute button could be on the forum page instead  
 Users felt that the indication of crowd levels can be given in a quantitative manner as well instead of solely focusing on colors and people to represent level of crowdedness.   
   
@@ -76,9 +75,10 @@ Include background geolocation(KIV)
 
 
 ***Version 4:***   
-→ Added camera option in forum for user to take pictures,
-of current situation instead
-→ Updated forum to include pictures as well <br />
+Added camera option in forum for user to take pictures,
+of current situation instead<br />
+Updated forum to include pictures as well <br /> 
 <img src="https://github.com/vesaliE/orbital1202/blob/master/Appscreenshots/finalLoginPage.png" width="200px">
 
 
+***Version 5:*** 
