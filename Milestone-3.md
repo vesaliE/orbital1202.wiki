@@ -34,7 +34,7 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 
 ## Features Implemented:<br />
 
-<p><h4>Feature 1 - Email login and choosing of username.</h4><br />
+<p><h4>Feature 1 - Email login and choosing of username.</h4>
 → This users to share as well as get information from live feed and forums.<br />
 → Logout option<br />
 → Remember me option for user if they wish not to retype every single time they logout <br /> </p>
