@@ -73,30 +73,28 @@ Since Ionic framework is a hybrid mobile app,  it can also be accessed on web.
 Below we will demonstrate how a user will use our app. The video below also shows a live demonstration of how our app works. We will also show the various versions our app have been through after continuous user-testing with friends,family as well as surveys conducted to get feedback and peer evaluation comments.
 
 ### What feedback were given in milestone 2 evaluation? 
-As quoted: 
->Can understand the purpose of this app. However, not very sure about the concrete benefits of the app. Perhaps more investigation is needed as to the tradeoff most NUS students make between distance of food outlet vs length of queues at that food outlet. E.g. Even if the queue length at biz canteen is extremely short, if I am currently at FASS, will I be willing to walk a much longer distance to biz canteen as compared to the Arts canteen? What percentage of NUS students are willing to walk a longer distance to avoid being stuck in a long queue? <br />
+1. Can understand the purpose of this app. However, not very sure about the concrete benefits of the app. Perhaps more investigation is needed as to the tradeoff most NUS students make between distance of food outlet vs length of queues at that food outlet. E.g. Even if the queue length at biz canteen is extremely short, if I am currently at FASS, will I be willing to walk a much longer distance to biz canteen as compared to the Arts canteen? What percentage of NUS students are willing to walk a longer distance to avoid being stuck in a long queue? 
+ >This depends on the users themselves as the main role of the app is to inform users of the current status of an outlet. The show nearby function simply tries to give the users a glimpse of the food outlets' status. Users who have more time maybe willing to travel to another area for food. For example, an user currently at FASS has 1 hour break before his next lesson in SOC, he might be more than willing to travel to biz canteen for food. This is again subjective and varies from user to user.
 
->> This depends on the users themselves as the main role of the app is to inform users of the current status of an outlet. The show nearby function simply tries to give the users a glimpse of the food outlets' status. Users who have more time maybe willing to travel to another area for food. For example, an user currently at FASS has 1 hour break before his next lesson in SOC, he might be more than willing to travel to biz canteen for food. This is again subjective and varies from user to user. 
+2. Does food quality at each of the food outlets play a role?
+>Not the purpose of our app. The main aim of our app is to inform the users the level of crowdedness in a particular food outlet of interest. 
 
->Does food quality at each of the food outlets play a role?
->>Not the purpose of our app. The main aim of our app is to inform the users the level of crowdedness in a particular food outlet of interest. 
+3. I think the food menu user story is a great idea. 
+>Yes, we have implemented that feature. :)
 
->I think the food menu user story is a great idea. 
->>Yes, we have implemented that feature. :)
+4. It will be even more convenient for the user if the user can select what kind of food he wants, and the canteens are ranked based on the crowdedness. 
+>Thank you for the suggestions, we will look into it as future enhancement of the app as we couldn't implement it due to time constraints. 
 
->It will be even more convenient for the user if the user can select what kind of food he wants, and the canteens are ranked based on the crowdedness. 
->>Thank you for the suggestions, we will look into it as future enhancement of the app as we couldn't implement it due to time constraints. 
+5. I understand that you want to use this feature to encourage the users to open your app, so their locations can be tracked. Maybe you can run a GPS service in your app at the background, so even if your App is not in focus, the location can still be tracked.
+>We have looked into background geolocation services, however, we are unable to implement it as it requires a plugin worth a few hundred dollars. However, background geolocation will definitely be a future refinement of the app. 
 
->I understand that you want to use this feature to encourage the users to open your app, so their locations can be tracked. Maybe you can run a GPS service in your app at the background, so even if your App is not in focus, the location can still be tracked.
->>We have looked into background geolocation services, however, we are unable to implement it as it requires a plugin worth a few hundred dollars. However, background geolocation will definitely be a future refinement of the app. 
+6. Allowing us to submit pictures in lieu of comments is a good idea.
+> We have implemented the feature. :) 
 
->Allowing us to submit pictures in lieu of comments is a good idea.
->> We have implemented the feature. :) 
+7. Users might be less inclined to use the offline food menu once they are familiar with the canteens, which will affect the accuracy of the crowdedness level. 
+> Yes, we agree with you. However, similar to the 'waze' app,  we are depending on users to contribute on forums even though we tap on their locations. Initially we were planning to involve the stall vendors in this app by providing us information as well as start a point system where users can collect/redeem coupons for food. However, our mentor advised us that it was beyond the scope of three months. We will definitely consider this if we are given the time and resources.
 
->Users might be less inclined to use the offline food menu once they are familiar with the canteens, which will affect the accuracy of the crowdedness level. 
->> Yes, we agree with you. However, similar to the 'waze' app,  we are depending on users to contribute on forums even though we tap on their locations. Initially we were planning to involve the stall vendors in this app by providing us information as well as start a point system where users can collect/redeem coupons for food. However, our mentor advised us that it was beyond the scope of three months. We will definitely consider this if we are given the time and resources.
-
->However, I like the ping idea, which is a good form of information crowd-sourcing. It is a good solution to the problems I have raised for the crowdedness ratings so far. 
->>Yes, we agree with you however, due to time constraints we were unable to do so, but will definitely be considered as a future refinement. 
-
-####<a href="https://youtu.be/SXQJr0h7pFs">View our Video</a>
+8. However, I like the ping idea, which is a good form of information crowd-sourcing. It is a good solution to the problems I have raised for the crowdedness ratings so far. 
+>Yes, we agree with you however, due to time constraints we were unable to do so, but will definitely be considered as a future refinement. 
+###<a href="https://github.com/vesaliE/orbital1202/wiki/App-Features" style="text-decoration:none;">User-testing & App Evolution </a>
+###<a href="https://youtu.be/SXQJr0h7pFs" style="text-decoration:none;">View our Video</a>
