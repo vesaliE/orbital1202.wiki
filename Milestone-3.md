@@ -57,7 +57,6 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 <p><h4>Feature 8 - Introduction tutorial</h4>
 → As per our mentor’s advice, not everyone knows the purpose of an app immediately after seeing it, therefore we decided to include a simple intro tutorial for new users to understand the symbols we are using. <br /></p>
 
-<h4> C
 
 ### App Details/Features: <br />
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
