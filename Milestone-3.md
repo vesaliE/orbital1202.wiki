@@ -72,3 +72,4 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
 Below we will demonstrate how a user will use our app. The video below also shows a live demonstration of how our app works. We will also show the various versions our app have been through after continuous user-testing with friends,family as well as surveys conducted to get feedback and peer evaluation comments.
 
+<a href="https://youtu.be/SXQJr0h7pFs"><h4>View our Video</h4></a>
