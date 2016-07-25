@@ -8,11 +8,10 @@ For our server database, we are using Firebase. In our app, the only place where
 In the storage of emails and password, Firebase has its own built in authorization system. On the client side, after a user registers with a new email and password. It is sent directly to the firebase server and an account is directly created there. We are unable to see the passwords within our database, and there are no functions calls to extract passwords either. Also, the resetting of passwords and changing of passwords are done by the server, as such there is little risk of the data leaking. As such, we believe the authorization system is quite secure and the emails and respective passwords are stored safely.
 
 Project Gemini Extensions:
-1) Mobile Client - Able to work on both Android and Ionic Platforms
-2) Downloading of user data - downloading user comments and images from forum system
-3) Application-specific feature extensions - 
-4) Multiple / Administrative Frontends - multiple templates created for users 
-5) Iterative Usability Testing - conducted multiple rounds of user testing 
+1) Mobile Client - Able to work on both Android and Ionic Platforms  
+2) Downloading of user data - downloading user comments and images from forum system  
+3) Application-specific feature extensions - Minor features like remember me, changing passwords, resetting passwords, contact us added.
+4) Iterative Usability Testing - conducted multiple rounds of user testing 
 
 Apollo 11 Extensions: 
 1) User Testing - conducted multiple rounds of user testing 
