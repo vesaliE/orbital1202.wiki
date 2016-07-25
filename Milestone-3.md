@@ -9,7 +9,17 @@ In the storage of emails and password, Firebase has its own built in authorizati
 
 Project Gemini Extensions:
 1) Mobile Client - Able to work on both Android and Ionic Platforms
-2) 
+2) Downloading of user data - downloading user comments and images from forum system
+3) Application-specific feature extensions - 
+4) Multiple / Administrative Frontends - multiple templates created for users 
+5) Iterative Usability Testing - conducted multiple rounds of user testing 
+
+Apollo 11 Extensions: 
+1) User Testing - conducted multiple rounds of user testing 
+2) Source code control - done through Github 
+3) Project Management - attached copy in skylab 
+
+ 
 
 ## What we proposed in milestone 2 and modified in milestone 3:<br/>
 
@@ -58,7 +68,7 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 → As per our mentor’s advice, not everyone knows the purpose of an app immediately after seeing it, therefore we decided to include a simple intro tutorial for new users to understand the symbols we are using. <br /></p>
 
 
-### App Details/Features: <br />
+<a href="https://github.com/vesaliE/orbital1202/wiki/Milestone-3/AppFeatures">### App Details/Features: <br /></a>
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
 Below we will demonstrate how a user will use our app. The video below also shows a live demonstration of how our app works. We will also show the various versions our app have been through after continuous user-testing with friends,family as well as surveys conducted to get feedback and peer evaluation comments.
 
