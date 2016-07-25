@@ -109,5 +109,5 @@ As a user, I would like an avenue to contact the developers so as to get help an
 8. However, I like the ping idea, which is a good form of information crowd-sourcing. It is a good solution to the problems I have raised for the crowdedness ratings so far. 
 >Yes, we agree with you however, due to time constraints we were unable to do so, but will definitely be considered as a future refinement. 
 
-###<a href="https://github.com/vesaliE/orbital1202/wiki/App-Features" style="text-decoration:none;">User-testing & App Evolution </a>
+###<a href="https://github.com/vesaliE/orbital1202/wiki/User-Testing-and-the-evolution-of-our-app" style="text-decoration:none;">User-testing & App Evolution </a>
 ###<a href="https://youtu.be/SXQJr0h7pFs" style="text-decoration:none;">View our Video</a>
