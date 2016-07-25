@@ -2,35 +2,35 @@
 
 We are using **Ionic** as our framework and **Firebase** as our backend database and using **Github** for our source code control. We have also greatly improved our UI since Milestone 2 submission and are aiming for Apollo 11. 
 
-## What we proposed in milestone 1 and modified in milestone 2:<br />
+<h4>Data Security</h4>
+For our server database, we are using Firebase. In our app, the only place where data security is important would be the storage of email and passwords. The comments submitted to users would be shown to all and would not matter. Also, the gps location stored are calculated internally and not shown to the users, hence there is no risk of a user’s location being revealed and shown to other users. 
 
-### 1: Crowd management features
-We are intending to use GPS or the camera system (if allowed) in the schools to let students determine if the canteens are crowded, thus allowing them to decide which canteen they should go.
+In the storage of emails and password, Firebase has its own built in authorization system. On the client side, after a user registers with a new email and password. It is sent directly to the firebase server and an account is directly created there. We are unable to see the passwords within our database, and there are no functions calls to extract passwords either. Also, the resetting of passwords and changing of passwords are done by the server, as such there is little risk of the data leaking. As such, we believe the authorization system is quite secure and the emails and respective passwords are stored safely.
 
-<h4>User Story</h4>
-As a user, I want to search for canteens that are not crowded when I have limited time between lessons for meals. To do this, the system should allow me to check the state of each canteen available in NUS through cameras or crowd numbers.<br />
+Project Gemini Extensions:
+1) Mobile Client - Able to work on both Android and Ionic Platforms
+2) 
 
-<h4>Our decision</h4>
-Access to cameras installed in NUS canteens is not given to us. Setting up our own cameras also involves costs and other permissions need to be granted as well which cannot be completed within 3 months. Therefore, we have decided not to use the cameras, but instead, using Geolocation (GPS) to track users using our apps, and process the data in order to output the crowd numbers to the users and allowed users to take photos instead and share it on the forum. <br />
-### 2: Suggestion of nearby eating places
-Depending on the amount of time the student has, the app can suggest places for the student to have their meals inside or outside of school (nearby shopping malls)
+## What we proposed in milestone 2 and modified in milestone 3:<br/>
 
-<h4>User Story</h4>
-As a user, I also want to find nearby places to have a meal when I do not wish to have my meal in school. To do this, the system should provide me with details of other eateries outside school based on the amount of time I have available for a meal.<br />
+### 1: Half done features listed above
+All our half done features stated in milestone 2 have been completed:
+- Adding a timestamp next to each comment
+- Color coding the eateries
+- Adding Icons next to the eateries 
 
-<h4> Our decision </h4>
-As per our mentor’s advice, we have decided to only concentrate on NUS eateries. The app will show the nearest eateries based the user’s current location <br />
-###  3: Queue System
-Adding a queue system for the canteens to queuing time. We are also considering an online payment system for students to pay for their food in NUS canteens but we are not sure if that is feasible. <br />
+### 2: Offline food menu
+An Offline food menu has been added to each canteen, which lists all the stalls available. Menus (if applicable)
+have also been added to the restaurants or cafes to incentivize users to use our app.
 
-<h4>User Story</h4>
-As a user, I want to be able to collect my food directly once it is ready without having to waste time queueing up. To do this, this system should provide me with a number, letting me know when my food is ready to be collected.
+### 3: Improving our UI 
+Our UI is now completed. We have slowly developed our UI over the course of one month, asking our friends and
+mentor for opinions and making changes accordingly before showing them again. We have compiled a timeline of how
+our UI evolved over the past month which can be seen in "UI Changes/User Testing" in the wiki. Our final UI design is based on our mentor's suggestion of sticking to a background which is related to the app, and using related colors for 
+the app in order to achieve a more professional look.
 
-<h4>Our Decision</h4>
-As per our mentor’s advice, we have decided to remove this feature as the scope will be too broad and we might not be able to finish the project within 3 months. Also, we concluded that it is not feasible to have a queue system in our current canteens as it would put too much stress on the current vendors from the extra work they need to do.
-
-Project Gemini extensions: mobile client, iterative usability testing, application-specific feature extensions, multiple / administrative frontends, downloading of user data.
-Apollo 11 extensions : project management, data security(through firebase authentication), user testing and source code control.  
+### 4: Location specific notifications
+We were unable to do this due to the lack of time and also due to the lack of proper devices to test it out. (none of us have an android phone. As such we dedcided to leave this as=side. 
 
 ### Features Implemented:<br />
 
@@ -56,6 +56,8 @@ Apollo 11 extensions : project management, data security(through firebase authen
  →  Thus we have included the address and google map for those who have the time and wish to explore other food outlets in NUS. <br /></p>
 <p><h4>Feature 8 - Introduction tutorial</h4><br />
 → As per our mentor’s advice, not everyone knows the purpose of an app immediately after seeing it, therefore we decided to include a simple intro tutorial for new users to understand the symbols we are using. <br /></p>
+
+<h4> C
 
 ### App Details/Features: <br />
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
