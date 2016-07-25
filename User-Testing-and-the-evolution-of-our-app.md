@@ -41,7 +41,7 @@ Mentor thinks it takes too long to reach the 'Nearby' and we should make it more
   
 ***Steps to be taken:***    
 Improving UI<br />
-As per mentor suggestion, add the top 3 nearby to the main page so that users can access the information more conveniently 
+As per mentor suggestion, add the top 3 nearby to the main page so that users can access the information more conveniently    
 Include the submission of pictures  <br />
 Include notification pings(KIV)  <br />
 Include background geolocation(KIV)  <br />
