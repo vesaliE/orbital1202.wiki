@@ -1,9 +1,9 @@
 ## There are currently 3 main ways you can test our app.
 
 <h4>Ionic View (App Store app)</h4>
-1) Install Ionic View from the App Store
-2) Login using: **Email: testuser1202orbital@gmail.com** , **Password: team1202orbtal**
-3) Choose orbital-1202 to test the app
+1) Install Ionic View from the App Store  
+2) Login using: **Email: testuser1202orbital@gmail.com** , **Password: team1202orbtal**  
+3) Choose orbital-1202 to test the app  
 
 Please allow location services to use the app. Please note that ionic view tends to be laggy at times. We apologize for being unable to deploy it on the app stores.
 
