@@ -87,7 +87,7 @@ _From Peer evaluation:_
 ***Improvements Made:***  
 + Remember me on login page added    <br />
 + Shifted contribute button to forum    <br />
-+ Added seating capacities of every eatery in our firebase database to carry out calculations to produce quantitative results, displayed as percentage.  <br />  
++ Added seating capacities of every eatery in our firebase database to carry out calculations to produce quantitative results, displayed as percentage.  <br />
 + Self improvement features such as a side menu allowing uses to change their password and logout    <br />
 + We also decided not to implement background geolocation as well as ping notifications which we explained in milestone 3.   <br /> 
   
