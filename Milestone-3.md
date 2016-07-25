@@ -38,23 +38,23 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 → This users to share as well as get information from live feed and forums.<br />
 → Logout option<br />
 → Remember me option for user if they wish not to retype every single time they logout <br /> </p>
-<p><h4>Feature 2 - Reset Password Option</h4><br />
+<p><h4>Feature 2 - Reset Password Option</h4>
 → For users who are unable to recall their passwords or did not use the remember me function.<br /></p>
-<p><h4>Feature 3 - Forum System</h4><br />
+<p><h4>Feature 3 - Forum System</h4>
 → Allows users to update  information based on the level of crowd, share live status of canteens.<br />
 → Users can see what other users have written and acts as a secondary source of information.<br />
  → Users can also upload images to the forum.<br /></p>
-<p><h4>Feature 4 - Shows different icons based on a canteen's level of crowdedness.</h4><br />
+<p><h4>Feature 4 - Shows different icons based on a canteen's level of crowdedness.</h4>
   → The crowd level in each canteen is determined by the number of people present in the database which is tracked by geolocation services using Geofire.<br /></p>
-<p><h4>Feature 5 - Shows the canteens nearest to you and its crowdedness level. </h4><br />
+<p><h4>Feature 5 - Shows the canteens nearest to you and its crowdedness level. </h4>
 → Based on geolocation services, top 3 canteens nearest from your locations are shown on the home page.<br />
 → Nearby function list all canteens arranged from nearest to furthest <br /></p>
-<p><h4>Feature 6 - Menu for cafes/fast food and stalls for canteens</h4><br />
+<p><h4>Feature 6 - Menu for cafes/fast food and stalls for canteens</h4>
 → Menu is also provided for users, especially for those who want to plan their meals, as an added incentive <br /></p>
-<p><h4>Feature 7 - Map and address for food outlets included</h4> <br />
+<p><h4>Feature 7 - Map and address for food outlets included</h4>
 → Based on a survey conducted, many students themselves do not have knowledge about the different food outlets available in NUS. <br />
  →  Thus we have included the address and google map for those who have the time and wish to explore other food outlets in NUS. <br /></p>
-<p><h4>Feature 8 - Introduction tutorial</h4><br />
+<p><h4>Feature 8 - Introduction tutorial</h4>
 → As per our mentor’s advice, not everyone knows the purpose of an app immediately after seeing it, therefore we decided to include a simple intro tutorial for new users to understand the symbols we are using. <br /></p>
 
 <h4> C
