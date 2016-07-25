@@ -72,6 +72,18 @@ We were unable to do this due to the lack of time and also due to the lack of pr
 Since Ionic framework is a hybrid mobile app,  it can also be accessed on web. 
 Below we will demonstrate how a user will use our app. The video below also shows a live demonstration of how our app works. We will also show the various versions our app have been through after continuous user-testing with friends,family as well as surveys conducted to get feedback and peer evaluation comments.
 
+### Current User Stories
+
+As a user, I want to search for canteens that are not crowded when I have limited time between lessons for meals. To do this, the system should allow me to check the state of each canteen available in NUS through crowd visualisations.
+
+As a user, I also want to find nearby places first to eat and then decide which one to go to depending on crowd levels. To do this, the system should provide me with details of eateries nearby based on my current location. 
+
+As a user, I want to know the details of a food outlet that I do not visit often, such as the opening hours and location. To do this, the system should provide me with details of a particular stall or cafe. 
+
+As a user, I would like to know additional details about a food outlet through others. To do this, the system should provide me with a forum system where other users like me can share their comments and pictures. 
+
+As a user, I would like an avenue to contact the developers so as to get help and inform them of any issues I face. To do this, the system should provide me with a contact form. 
+
 ### What feedback were given in milestone 2 evaluation? 
 1. Can understand the purpose of this app. However, not very sure about the concrete benefits of the app. Perhaps more investigation is needed as to the tradeoff most NUS students make between distance of food outlet vs length of queues at that food outlet. E.g. Even if the queue length at biz canteen is extremely short, if I am currently at FASS, will I be willing to walk a much longer distance to biz canteen as compared to the Arts canteen? What percentage of NUS students are willing to walk a longer distance to avoid being stuck in a long queue? 
  >This depends on the users themselves as the main role of the app is to inform users of the current status of an outlet. The show nearby function simply tries to give the users a glimpse of the food outlets' status. Users who have more time maybe willing to travel to another area for food. For example, an user currently at FASS has 1 hour break before his next lesson in SOC, he might be more than willing to travel to biz canteen for food. This is again subjective and varies from user to user.
